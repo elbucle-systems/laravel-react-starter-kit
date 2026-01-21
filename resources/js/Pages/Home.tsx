@@ -2,7 +2,7 @@ import Layout from "@/components/Layout";
 import type { User } from "@/types";
 import { Sparkles } from "lucide-react";
 
-export default function Welcome({ user }: { user: User }) {
+export default function Home({ user }: { user: User }) {
     return (
         <Layout user={user} title="Welcome to EdClip">
             <div className="flex items-center gap-3">

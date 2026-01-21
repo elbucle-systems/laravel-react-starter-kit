@@ -14,6 +14,11 @@ use Inertia\Response;
 
 class AuthController extends Controller
 {
+    public function home(): Response
+    {
+        return Inertia::render('Home');
+    }
+
     public function showLogin(): Response
     {
         return Inertia::render('Auth/Login');
@@ -26,7 +31,7 @@ class AuthController extends Controller
         if (Auth::attempt($credentials, $request->boolean('remember'))) {
             $request->session()->regenerate();
 
-            return redirect()->intended(route('welcome'));
+            return redirect()->intended(route('home'));
         }
 
         return back()->withErrors([
@@ -47,7 +52,7 @@ class AuthController extends Controller
 
         Auth::login($user);
 
-        return redirect()->route('welcome');
+        return redirect()->route('home');
     }
 
     public function logout(): RedirectResponse

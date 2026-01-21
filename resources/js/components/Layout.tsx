@@ -44,10 +44,10 @@ export default function Layout({
                             <Link
                                 className={cn(
                                     "rounded-md px-3 py-1.5 text-sm font-medium transition-colors hover:bg-gray-200 dark:hover:bg-gray-700",
-                                    route().current("welcome") &&
+                                    route().current("home") &&
                                         "bg-gray-200 dark:bg-gray-700",
                                 )}
-                                href={route("welcome")}
+                                href={route("home")}
                             >
                                 Home
                             </Link>

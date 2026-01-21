@@ -12,7 +12,6 @@ Route::middleware('guest')->group(function () {
 });
 
 Route::middleware('auth')->group(function () {
-    Route::get('/', function () {
-        return Inertia::render('Welcome');
-    })->name('welcome');
+    Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
+    Route::get("/", [AuthController::class, 'home'])->name("home");
 });
