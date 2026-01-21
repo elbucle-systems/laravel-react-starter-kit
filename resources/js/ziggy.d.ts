@@ -3,7 +3,8 @@ declare module 'ziggy-js' {
   interface RouteList {
     "login": [],
     "register": [],
-    "welcome": [],
+    "logout": [],
+    "home": [],
     "storage.local": [
         {
             "name": "path",

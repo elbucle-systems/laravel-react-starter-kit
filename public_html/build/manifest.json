@@ -3,19 +3,12 @@
     "file": "assets/inertia-DcsoGR2S.js",
     "name": "inertia"
   },
-  "_tiptap-Dg5g1Ty5.js": {
-    "file": "assets/tiptap-Dg5g1Ty5.js",
-    "name": "tiptap",
-    "imports": [
-      "_inertia-DcsoGR2S.js"
-    ]
-  },
   "_vendor-l0sNRNKZ.js": {
     "file": "assets/vendor-l0sNRNKZ.js",
     "name": "vendor"
   },
   "resources/css/app.css": {
-    "file": "assets/app-FBElnnO1.css",
+    "file": "assets/app-CnjCv27q.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -24,12 +17,11 @@
     ]
   },
   "resources/js/app.tsx": {
-    "file": "assets/app-DoPeAJjU.js",
+    "file": "assets/app-nc2KsxGL.js",
     "name": "app",
     "src": "resources/js/app.tsx",
     "isEntry": true,
     "imports": [
-      "_tiptap-Dg5g1Ty5.js",
       "_inertia-DcsoGR2S.js"
     ]
   }
